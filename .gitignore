@@ -1,0 +1,8 @@
+.venv*/
+venv*/
+__pycache__/
+*.py[cod]
+
+fasttext_data_*.txt
+reviews_model.*
+yelp_academic_dataset_review.json
